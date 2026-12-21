@@ -1,14 +1,25 @@
 # Hi, I'm Mohammad Hossein 👋
 
-Software Developer | Python | Web Development | AI Enthusiast
+Software Developer | Python | Web Development | Backend | AI Research
 
-I'm a student and aspiring software engineer passionate about building useful applications, exploring emerging technologies, and solving real-world problems through code.
-
-I enjoy turning ideas into working products and continuously improving my engineering skills.
+I build useful applications and test ideas with evidence. My current focus is full-stack web products and
+rigorous evaluation of machine-learning models.
 
 ---
 
 🚀 Featured Projects
+
+🧪 NeuroGraph AI (research prototype)
+
+A Python platform for evaluating financial forecasting models without look-ahead bias. Includes walk-forward
+validation, bootstrap confidence intervals for Sharpe, LSTM and Transformer models, a correlation-graph
+analysis, a FastAPI service and a Streamlit dashboard. Honest negative results are reported.
+
+🕯️ Maison Orél: perfume store (full-stack)
+
+An animated e-commerce storefront with an Express API: registration and sign-in with hashed passwords (bcrypt),
+JWT sessions, a server-side cart and a product catalogue.
+https://github.com/mh-dev128/maison-orel-store
 
 🎮 GameOptimizer
 
@@ -36,17 +47,20 @@ Languages
 - JavaScript
 - HTML5
 - CSS3
+- SQL (SQLite)
 
 Libraries & Technologies
 
-- CustomTkinter
-- Three.js
-- GSAP
+- NumPy, pandas, scikit-learn, PyTorch
+- FastAPI, Express, Streamlit
+- CustomTkinter, Three.js, GSAP
+- NetworkX, Plotly
 
 Tools
 
 - Git
 - GitHub
+- pytest, ruff
 - VS Code
 
 ---
@@ -54,16 +68,9 @@ Tools
 🎯 Current Goals
 
 - Strengthening software engineering fundamentals
-- Improving Python and JavaScript skills
-- Learning backend development and API design
-- Exploring Artificial Intelligence and Machine Learning
+- Backend development and API design
+- Machine learning evaluation methodology
 - Building practical, well-documented projects
-
----
-
-📚 My Learning Path
-
-"Software Development" → "Backend Engineering" → "AI & Machine Learning"
 
 ---
 
@@ -75,6 +82,5 @@ Tools
 
 💡 My Philosophy
 
-I believe the best way to learn engineering is by building, experimenting, making mistakes, and improving.
-
-Always learning. Always building. 🚀
+I believe the best way to learn engineering is by building, testing, documenting the results (including the
+failures), and improving.
