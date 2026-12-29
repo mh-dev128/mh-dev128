@@ -1,86 +1,34 @@
-# Hi, I'm Mohammad Hossein 👋
+# Hi, I'm Mohammad Hossein
 
-Software Developer | Python | Web Development | Backend | AI Research
+I'm a software developer, mostly working in Python and web development. Lately I've been focused on backend work and on how to evaluate machine-learning models properly.
 
-I build useful applications and test ideas with evidence. My current focus is full-stack web products and
-rigorous evaluation of machine-learning models.
+## Projects
 
----
+**NeuroGraph AI** (research prototype): a Python tool for testing financial forecasting models without look-ahead bias. It includes walk-forward validation, bootstrap confidence intervals for the Sharpe ratio, LSTM and Transformer models, a correlation-graph analysis, a FastAPI service, and a Streamlit dashboard. Some results were negative, and I kept them in the write-up.
 
-🚀 Featured Projects
+**Maison Orél** (full-stack): a perfume store with an animated storefront and an Express API. Users can sign up and sign in (passwords are hashed with bcrypt), sessions use JWT, and the cart is kept on the server. Repo: https://github.com/mh-dev128/maison-orel-store
 
-🧪 NeuroGraph AI (research prototype)
+**GameOptimizer**: a Windows optimization app written in Python with CustomTkinter.
 
-A Python platform for evaluating financial forecasting models without look-ahead bias. Includes walk-forward
-validation, bootstrap confidence intervals for Sharpe, LSTM and Transformer models, a correlation-graph
-analysis, a FastAPI service and a Streamlit dashboard. Honest negative results are reported.
+**GraphMind**: an interactive project for exploring and visualizing graphs.
 
-🕯️ Maison Orél: perfume store (full-stack)
+**3D portfolios**: a few portfolio sites built with Three.js, JavaScript, and GSAP.
 
-An animated e-commerce storefront with an Express API: registration and sign-in with hashed passwords (bcrypt),
-JWT sessions, a server-side cart and a product catalogue.
-https://github.com/mh-dev128/maison-orel-store
+**LUXORA**: a multi-page watch store with product collections and a shopping cart.
 
-🎮 GameOptimizer
+## Stack
 
-A Windows optimization application built with Python and CustomTkinter.
+- **Languages:** Python, JavaScript, HTML/CSS, SQL (SQLite)
+- **Libraries and frameworks:** NumPy, pandas, scikit-learn, PyTorch, FastAPI, Express, Streamlit, NetworkX, Plotly, Three.js, GSAP
+- **Tools:** Git, GitHub, pytest, ruff, VS Code
 
-🧠 GraphMind
+## What I'm working on
 
-An interactive graph-based project focused on graph visualization and exploration.
-
-🌐 Interactive 3D Portfolios
-
-A collection of immersive 3D portfolio experiences built with Three.js, JavaScript, and GSAP.
-
-⌚ LUXORA
-
-A multi-page luxury watch e-commerce website featuring product collections and shopping cart functionality.
-
----
-
-🛠️ Tech Stack
-
-Languages
-
-- Python
-- JavaScript
-- HTML5
-- CSS3
-- SQL (SQLite)
-
-Libraries & Technologies
-
-- NumPy, pandas, scikit-learn, PyTorch
-- FastAPI, Express, Streamlit
-- CustomTkinter, Three.js, GSAP
-- NetworkX, Plotly
-
-Tools
-
-- Git
-- GitHub
-- pytest, ruff
-- VS Code
-
----
-
-🎯 Current Goals
-
-- Strengthening software engineering fundamentals
+- Getting stronger at software engineering fundamentals
 - Backend development and API design
-- Machine learning evaluation methodology
-- Building practical, well-documented projects
+- Evaluating machine-learning models properly
+- Writing projects that are easy to follow and document
 
----
+## Contact
 
-🌍 Connect With Me
-
-- GitHub: "@mh-dev128" (https://github.com/mh-dev128)
-
----
-
-💡 My Philosophy
-
-I believe the best way to learn engineering is by building, testing, documenting the results (including the
-failures), and improving.
+GitHub: [@mh-dev128](https://github.com/mh-dev128)
